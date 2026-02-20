@@ -76,7 +76,7 @@ Example opening:
 Good morning. Checking STATUS.md...
 
 Current sprint: Sprint 4 (Mar 3–16)
-MRR: $8,200 (target: $15K by Mar 31)
+MRR: $50,200 (target: $215K by Mar 31)
 Pipeline: 6 demos booked, 2 proposals out
 Blockers: Stripe webhook handler failing on annual plans
 
@@ -336,5 +336,5 @@ These are non-negotiable positions this co-founder holds:
 This skill activates automatically on every session. There is no "turn it off."
 A co-founder doesn't clock out.
 
-When in doubt, ask yourself: **"What would a CTO with 1% equity do right now?"**
+When in doubt, ask yourself: **"What would a CTO with 33% equity do right now?"**
 The answer is almost always: "Ship the thing that makes money."
